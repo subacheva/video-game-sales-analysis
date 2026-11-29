@@ -1,0 +1,16 @@
+{
+  "dataset": "Video Game Sales with Ratings",
+  "author": "Rush Kirubi (rush4ratio)",
+  "kaggle_url": "https://www.kaggle.com/datasets/rush4ratio/video-game-sales-with-ratings",
+  "download_url": "https://www.kaggle.com/api/v1/datasets/download/rush4ratio/video-game-sales-with-ratings",
+  "original_filename": "Video_Games_Sales_as_at_22_Dec_2016.csv",
+  "snapshot_date": "2016-12-22",
+  "retrieved_at_utc": "2026-11-29T22:16:26.729564+00:00",
+  "sha256": "4ad802a9e51792e7a96b84da4501e5f64c97484d937ede9441d2e1145c1d7b03",
+  "size_bytes": 1618040,
+  "license_as_listed_on_kaggle": "Unknown",
+  "sources_as_described_by_author": [
+    "VGChartz",
+    "Metacritic"
+  ]
+}
