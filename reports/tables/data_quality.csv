@@ -1,0 +1,17 @@
+column,raw_missing,normalized_missing,newly_identified_missing_or_invalid,cleaned_missing,raw_dtype,cleaned_dtype
+Name,2,2,0,0,str,string
+Platform,0,0,0,0,str,string
+Year_of_Release,269,273,4,0,float64,int64
+Genre,2,2,0,0,str,string
+Publisher,54,54,0,0,str,string
+NA_Sales,0,0,0,0,float64,float64
+EU_Sales,0,0,0,0,float64,float64
+JP_Sales,0,0,0,0,float64,float64
+Other_Sales,0,0,0,0,float64,float64
+Global_Sales,0,0,0,0,float64,float64
+Critic_Score,8582,8582,0,0,float64,int64
+Critic_Count,8582,8582,0,0,float64,int64
+User_Score,6704,9129,2425,0,str,float64
+User_Count,9129,9129,0,0,float64,int64
+Developer,6623,6623,0,0,str,string
+Rating,6769,6769,0,0,str,string

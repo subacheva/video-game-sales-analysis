@@ -1,0 +1,23 @@
+{
+  "raw_records": 16719,
+  "raw_columns": 16,
+  "raw_complete_records_before_validation": 6825,
+  "complete_records_after_normalization_before_deduplication": 6825,
+  "exact_duplicates_removed": 0,
+  "business_duplicates_removed": 1,
+  "incomplete_or_invalid_records_removed": 9894,
+  "cleaned_records": 6824,
+  "removed_records": 9895,
+  "retained_pct": 40.815838267838984,
+  "raw_unique_titles": 11561,
+  "cleaned_unique_titles": 4377,
+  "cleaned_platforms": 17,
+  "cleaned_genres": 12,
+  "year_min": 1985,
+  "year_max": 2016,
+  "cleaned_missing_cells": 0,
+  "cleaned_exact_duplicates": 0,
+  "total_sales_millions": 5307.04,
+  "mean_sales_millions": 0.7777022274325909,
+  "median_sales_millions": 0.29
+}

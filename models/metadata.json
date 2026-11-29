@@ -1,0 +1,84 @@
+{
+  "best_model": "RandomForest",
+  "selection_metric": "Minimum grouped 5-fold CV MAE on the training set; dummy is a reference, not a candidate",
+  "random_state": 42,
+  "target": "Global_Sales",
+  "target_unit": "million copies",
+  "target_transformation": "log1p for LinearRegression and RandomForest; inverse is max(0, expm1(prediction)) in original units",
+  "features": [
+    "Year_of_Release",
+    "Critic_Score",
+    "Critic_Count",
+    "User_Score",
+    "User_Count",
+    "Platform",
+    "Genre",
+    "Rating"
+  ],
+  "excluded_leakage_features": [
+    "NA_Sales",
+    "EU_Sales",
+    "JP_Sales",
+    "Other_Sales"
+  ],
+  "train_records": 5437,
+  "test_records": 1387,
+  "train_title_groups": 3501,
+  "test_title_groups": 876,
+  "overlapping_title_groups": 0,
+  "cv_folds": 5,
+  "training_release_year_min": 1992,
+  "training_release_year_max": 2016,
+  "categories": {
+    "Platform": [
+      "3DS",
+      "DC",
+      "DS",
+      "GBA",
+      "GC",
+      "PC",
+      "PS",
+      "PS2",
+      "PS3",
+      "PS4",
+      "PSP",
+      "PSV",
+      "Wii",
+      "WiiU",
+      "X360",
+      "XB",
+      "XOne"
+    ],
+    "Genre": [
+      "Action",
+      "Adventure",
+      "Fighting",
+      "Misc",
+      "Platform",
+      "Puzzle",
+      "Racing",
+      "Role-Playing",
+      "Shooter",
+      "Simulation",
+      "Sports",
+      "Strategy"
+    ],
+    "Rating": [
+      "E",
+      "E10+",
+      "K-A",
+      "M",
+      "RP",
+      "T"
+    ]
+  },
+  "trained_on": "training partition only; holdout test never included in fit",
+  "cleaned_data_sha256": "6a3afa1223bd205685a2b8ead7de270bbd4cf39261229b5e29b53fc20f15abd0",
+  "model_sha256": "bfdb50745f2682ea4f01c01653a7ad8124f9acb9ca5cec9ffea6703024923ec1",
+  "limitations": [
+    "Complete-case subset is not representative of all video games",
+    "Snapshot is from 2016; no forecast for the current market",
+    "Review scores are post-release information",
+    "Sales numbers are rounded estimates"
+  ]
+}
